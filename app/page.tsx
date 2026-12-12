@@ -18,8 +18,6 @@ export default function HomePage() {
         <HeroVideo />
 
         <div className="wrap">
-          <TiltBadge href="/articles/community-interest-company">10 years · Big news →</TiltBadge>
-
           <h1>
             Technical talks, great craic,{" "}
             <span className="nobr">
