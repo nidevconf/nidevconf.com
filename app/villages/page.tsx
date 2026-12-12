@@ -7,7 +7,7 @@ import SiteHeader from "../_components/SiteHeader";
 const FORM = "https://forms.gle/2zWFfxfsPCfqbrCa7";
 
 const description =
-  "Villages are themed, hands-on spaces run by the community at NIDC on Saturday, 21st November 2026 at the International Convention Centre Belfast.";
+  "Villages are themed, hands-on spaces run by the community at NIDC on Saturday, 21st November 2026 at the ICC Belfast.";
 
 export const metadata: Metadata = {
   title: "Villages",
