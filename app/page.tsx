@@ -63,6 +63,8 @@ export default function HomePage() {
           </div>
         </section>
 
+        <LoadingNidc2027 />
+
         {/* ----- CALL FOR VILLAGES ----- */}
         <section className="section" id="village">
           <div className="wrap section-split">

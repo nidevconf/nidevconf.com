@@ -13,11 +13,13 @@ const HOLD = 32; // ticks spent stuck at 99% before the build "restarts"
 // [progress at which the line appears, text]
 const LOG: [number, string][] = [
   [0, "git checkout -b nidc-2027"],
-  [10, "npm install craic speakers sponsors"],
-  [26, "added 1,000 developers, 0 vulnerabilities (allegedly)"],
+  [10, "npm install craic speakers villages workshops exhibitions"],
+  [26, "added 700 techies, 0 vulnerabilities (allegedly)"],
   [42, "npm run build"],
   [58, "compiling agenda... TODO: more coffee"],
-  [80, "warn: venue is a peer dependency of ICC Belfast"],
+  [80, "warn: deprecated: Wi-Fi password \"password123\""],  
+  [87, "1 package is looking for funding"],
+  [88, "  email `organisers@nidevconf.com` for details"],
   [99, "stuck at 99%: waiting on a merge conflict in the coffee queue"],
 ];
 
@@ -73,7 +75,6 @@ export default function LoadingNidc2027() {
           <span className="prompt">&gt;</span> NIDC 2027 loading<span className="cursor" />
         </p>
       </div>
-      <figcaption className="loading-nidc-note">ETA: when it&apos;s ready. Don&apos;t @ us.</figcaption>
     </figure>
   );
 }
