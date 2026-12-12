@@ -4,7 +4,6 @@ import SiteFooter from "./_components/SiteFooter";
 import SiteHeader from "./_components/SiteHeader";
 import Tickets from "./_components/Tickets";
 import TopicChips from "./_components/TopicChips";
-import TiltBadge from "./_components/TiltBadge";
 import HeroVideo from "./_components/HeroVideo";
 import SponsorStrip from "./_components/SponsorStrip";
 import LoadingNidc2027 from "./_components/LoadingNidc2027";
@@ -34,45 +33,37 @@ export default function HomePage() {
           </p>
 
           <p className="when">
-            Saturday, 21st November 2026
-            <span className="dot"></span> International Convention Centre, Belfast
+            Watch out for NIDC 2027!
           </p>
         </div>
 
         <div className="hero-sponsor">
-          <span className="hero-sponsor-label">Headline Sponsor</span>
+          <span className="hero-sponsor-label">2026 Headline Sponsor</span>
           <img src="/images/sponsors/gearset-white.svg" alt="Gearset" />
         </div>
       </section>
 
       {/* ================= MAIN ================= */}
       <main id="main-content">
-        <SponsorStrip />
 
-        {/* ----- AGENDA ----- */}
-        <section className="section" id="agenda">
+        {/* ----- TALKS ----- */}
+        <section className="section" id="talks">
           <div className="wrap section-centered">
-            <h2 className="sec-title">Agenda</h2>
+            <h2 className="sec-title">Missed 2026? Catch up here</h2>
             <p className="sec-lead">
               Nerd out and learn from
               <br />
               engineers, hackers, designers, and PhDs.
             </p>
-            <TopicChips />
             <p className="sec-body">
               The place to be for enthusiasts, students, and professionals across software,
               product, cloud, data, UX, games, infrastructure, open source, security, AI, and
               everything in between. Come on down, and bring along your team.
             </p>
-            <div className="btn-row">
-              <a className="btn btn-primary" href="https://agenda.nidevconf.com/agenda">
-                Build your agenda <span className="arrow">→</span>
-              </a>
-            </div>
-            <Schedule />
-            <LoadingNidc2027 />
           </div>
         </section>
+
+        <LoadingNidc2027 />
 
         {/* ----- CALL FOR VILLAGES ----- */}
         <section className="section" id="village">
@@ -126,15 +117,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ----- ABOUT ----- */}
-        <section className="section" id="about">
-          <div className="wrap section-centered">
-            <h2 className="sec-title">
-              Celebrating <span className="hl hl-y">10 years</span> of tech community in Northern
-              Ireland.
-            </h2>
-          </div>
-        </section>
+        <SponsorStrip />
 
         {/* ----- TICKETS ----- */}
         <Tickets id="tickets" />
