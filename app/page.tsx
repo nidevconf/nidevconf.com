@@ -6,6 +6,7 @@ import Tickets from "./_components/Tickets";
 import TopicChips from "./_components/TopicChips";
 import HeroVideo from "./_components/HeroVideo";
 import SponsorStrip from "./_components/SponsorStrip";
+import LoadingNidc2027 from "./_components/LoadingNidc2027";
 
 export default function HomePage() {
   return (
