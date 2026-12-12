@@ -16,7 +16,6 @@ export default function SiteFooter() {
               role="img"
               aria-label="NIDC"
             >
-              <img className="logo-mark" src="/images/nidc-mark.png" alt="" aria-hidden />
               <img className="logo-word" src="/images/nidc-wordmark.png" alt="" aria-hidden />
             </span>
             <p className="foot-blurb">
