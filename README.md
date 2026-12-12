@@ -1,6 +1,6 @@
 # NIDC - Northern Ireland Developer Conference
 
-The official website for [NIDC 2026](https://nidevconf.com), Northern Ireland's premier developer conference, celebrating 10 years. Saturday 21st November 2026 at ICC Belfast.
+The official website for [NIDC](https://nidevconf.com), Northern Ireland's biggest community-led developer conference. 2027 venue and date will be announced soon!
 
 Built with [Next.js 16](https://nextjs.org) and deployed to GitHub Pages.
 
