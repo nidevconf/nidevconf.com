@@ -24,20 +24,12 @@ export default function SiteFooter() {
               Come on down, and bring your friends, family, and colleagues.
             </p>
             <p className="foot-term">
-              <span className="prompt">{">"}</span> Sat 21 Nov 2026 · 08:00–17:10 · International Convention Centre Belfast
+              <span className="prompt">{">"}</span> See you again at NIDC 2027!
               <span className="cursor" aria-hidden></span>
             </p>
           </div>
 
           <div className="foot-cols">
-            <div>
-              <h4>On the day</h4>
-              <Link href="/agenda">Agenda</Link>
-              <Link href="/villages">Villages</Link>
-              <Link href="/maps">Floor map</Link>
-              <Link href="/feedback">Feedback</Link>
-            </div>
-
             <div>
               <h4>Get involved</h4>
               <a href="https://ti.to/nidc/nidc-2026-10th-anniversary">Get yer&apos; tickets</a>
