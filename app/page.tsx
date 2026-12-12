@@ -4,7 +4,6 @@ import SiteFooter from "./_components/SiteFooter";
 import SiteHeader from "./_components/SiteHeader";
 import Tickets from "./_components/Tickets";
 import TopicChips from "./_components/TopicChips";
-import TiltBadge from "./_components/TiltBadge";
 import HeroVideo from "./_components/HeroVideo";
 import SponsorStrip from "./_components/SponsorStrip";
 
