@@ -41,7 +41,7 @@ export default function HomePage() {
 
           <div className="btn-row">
             <a className="btn btn-primary" href={REGISTER_INTEREST}>
-              Put me down for 2027 <span className="arrow">→</span>
+              Put me down for 2027
             </a>
             <a className="btn btn-secondary" href="#sponsor">
               Sponsor 2027
