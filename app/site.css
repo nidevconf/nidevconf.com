@@ -703,6 +703,8 @@ body:has(.talk-dialog[open]){overflow:hidden;}
 .statement-photo{margin:var(--s5) 0 0;overflow:hidden;}
 .statement-photo img{display:block;width:100%;height:clamp(260px,40vw,460px);
   object-fit:cover;object-position:center 28%;}
+/* speakers/volunteers "coming later" line under the volunteer photo */
+.statement-note{margin-top:var(--s4);}
 
 /* ============================================================
    FOOTER

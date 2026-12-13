@@ -144,6 +144,11 @@ export default function HomePage() {
                 alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
               />
             </figure>
+            <p className="sec-body statement-note">
+              Fancy speaking or volunteering at NIDC 2027? Calls open later in the year.{" "}
+              <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> to
+              hear first.
+            </p>
           </div>
         </section>
 
