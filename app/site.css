@@ -293,6 +293,10 @@ ul{margin:0;}
 /* Pinned to the bottom of the video panel. The wrap's padding-bottom below reserves
    its height so the centred copy can't run under it on a short viewport. */
 .hero .wrap{padding-bottom:calc(var(--s6) + 88px);}
+/* phones: "tech community." never wraps, so the headline scales with the screen
+   instead of pushing the grid item wider than the viewport (min-width:0 lets it shrink) */
+.hero .wrap{min-width:0;}
+@media (max-width:560px){.hero h1{font-size:min(40px,9.5vw);}}
 .hero-sponsor{position:absolute;left:0;right:0;bottom:calc(16px + 28px);z-index:1;
   display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none;}
 .hero-sponsor-label{font-family:var(--display);font-weight:500;font-size:12px;color:var(--white);}
