@@ -21,7 +21,7 @@ export default function HomePage() {
         <HeroVideo />
 
         <div className="wrap">
-          <TiltBadge href={REGISTER_INTEREST}>NIDC 2027 · Coming soon →</TiltBadge>
+          <TiltBadge href={REGISTER_INTEREST}>NIDC 2027 · Coming soon</TiltBadge>
 
           <h1>
             Technical talks, great craic,{" "}
