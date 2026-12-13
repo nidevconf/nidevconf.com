@@ -5,8 +5,11 @@ import SiteHeader from "./_components/SiteHeader";
 import Tickets from "./_components/Tickets";
 import TopicChips from "./_components/TopicChips";
 import HeroVideo from "./_components/HeroVideo";
+import TiltBadge from "./_components/TiltBadge";
 import SponsorStrip from "./_components/SponsorStrip";
 import LoadingNidc2027 from "./_components/LoadingNidc2027";
+
+const REGISTER_INTEREST = "https://ti.to/nidc/nidc-2026-10th-anniversary#register-interest";
 
 export default function HomePage() {
   return (
@@ -18,6 +21,8 @@ export default function HomePage() {
         <HeroVideo />
 
         <div className="wrap">
+          <TiltBadge href={REGISTER_INTEREST}>NIDC 2027 · Coming soon →</TiltBadge>
+
           <h1>
             Technical talks, great craic,{" "}
             <span className="nobr">
@@ -32,9 +37,16 @@ export default function HomePage() {
             </span>
           </p>
 
-          <p className="when">
-            Watch out for NIDC 2027!
-          </p>
+          <p className="when">Thanks a million to everyone who made 2026 happen.</p>
+
+          <div className="btn-row">
+            <a className="btn btn-primary" href={REGISTER_INTEREST}>
+              Put me down for 2027 <span className="arrow">→</span>
+            </a>
+            <a className="btn btn-secondary" href="#sponsor">
+              Sponsor 2027
+            </a>
+          </div>
         </div>
 
         <div className="hero-sponsor">

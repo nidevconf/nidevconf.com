@@ -322,6 +322,7 @@ ul{margin:0;}
 .hero .btn-primary:hover{background:#E0E0E0;}
 .hero .btn-secondary{color:var(--white);border-color:var(--white);}
 .hero .btn-secondary:hover{background:var(--white);color:#121212;}
+.hero .btn-row{justify-content:center;margin-top:28px;}
 
 /* Topic chips — highlighters for the schedule. They follow you down it: sticky
    just under the header for as long as the section lasts (sticky is bounded by
