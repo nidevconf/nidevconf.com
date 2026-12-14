@@ -65,6 +65,28 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* ----- TALKS & WORKSHOPS ----- */}
+        <section className="section" id="talks">
+          <div className="wrap section-split">
+            <div>
+              <h2 className="sec-title">
+                Talks and <span className="hl">workshops</span>
+              </h2>
+              <p className="sec-body">
+                Technical talks and hands-on workshops from engineers, hackers, designers and
+                PhDs — software, cloud, data, UX, games, security, AI and everything in between.
+                Thank you to every speaker and workshop host who shared their know-how in 2026.
+              </p>
+            </div>
+            {/* TODO: swap the placeholders for photos, e.g.
+                <img src="/images/talks.jpg" width="1600" height="1066" loading="lazy" alt="…" /> */}
+            <div className="section-media pair">
+              <div className="media-placeholder" aria-hidden="true">Talk photo</div>
+              <div className="media-placeholder" aria-hidden="true">Workshop photo</div>
+            </div>
+          </div>
+        </section>
+
         {/* ----- CALL FOR SPONSORS ----- */}
         <section className="section" id="sponsor">
           <div className="wrap section-split media-left">
@@ -99,7 +121,8 @@ export default function HomePage() {
               </h2>
               <p className="sec-body">
                 Villages are themed, hands-on spaces run by the community — making, kids&apos;
-                coding, cyber, games and more. Got an idea for one? We&apos;d love to host it.
+                coding, cyber, games and more. Huge thanks to everyone who ran a village in
+                2026: you made the day. Got an idea for one? We&apos;d love to host it.
               </p>
               <div className="btn-row">
                 <a className="btn btn-primary" href="https://forms.gle/2zWFfxfsPCfqbrCa7">
@@ -123,7 +146,8 @@ export default function HomePage() {
         <section className="section calls-later">
           <div className="wrap section-centered">
             <p className="sec-body">
-              Fancy speaking or volunteering at NIDC 2027? Calls open later in the year.{" "}
+              Fancy speaking, volunteering or running a village at NIDC 2027? Calls open later
+              in the year.{" "}
               <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> to
               hear first.
             </p>
