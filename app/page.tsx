@@ -58,24 +58,12 @@ export default function HomePage() {
       {/* ================= MAIN ================= */}
       <main id="main-content">
 
-        {/* ----- TALKS ----- */}
-        <section className="section" id="talks">
-          <div className="wrap section-centered">
-            <h2 className="sec-title">Missed 2026? Catch up here</h2>
-            <p className="sec-lead">
-              Nerd out and learn from
-              <br />
-              engineers, hackers, designers, and PhDs.
-            </p>
-            <p className="sec-body">
-              The place to be for enthusiasts, students, and professionals across software,
-              product, cloud, data, UX, games, infrastructure, open source, security, AI, and
-              everything in between. Come on down, and bring along your team.
-            </p>
+        {/* ----- NIDC 2027 LOADING ----- */}
+        <section className="section">
+          <div className="wrap">
+            <LoadingNidc2027 />
           </div>
         </section>
-
-        <LoadingNidc2027 />
 
         {/* ----- CALL FOR VILLAGES ----- */}
         <section className="section" id="village">

@@ -1052,7 +1052,7 @@ footer.site .social-github{--brand:#FFFFFF;}
 .venue-map-link img{display:block;width:100%;height:auto;border-radius:var(--r);}
 
 /* NIDC 2027 "loading" joke under the agenda: a fake build that sticks at 99% */
-.loading-nidc{margin:56px auto 0;max-width:640px;text-align:left;}
+.loading-nidc{margin:0 auto;max-width:640px;text-align:left;}
 .loading-nidc-term{border:1px solid var(--line);border-radius:var(--r);background:var(--field);
   overflow:hidden;font-size:14px;line-height:1.6;color:var(--ink);}
 .loading-nidc-bar{display:flex;justify-content:space-between;gap:12px;padding:8px 16px;
