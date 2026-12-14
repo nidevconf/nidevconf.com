@@ -110,25 +110,18 @@ export default function HomePage() {
           </div>
         </section>
 
-        <SponsorStrip />
-
         {/* ----- CALL FOR VILLAGES ----- */}
         <section className="section" id="village">
           <div className="wrap section-split">
             <div>
               <h2 className="sec-title">
-                Run a <span className="hl">village</span>
+                Community <span className="hl">villages</span>
               </h2>
               <p className="sec-body">
                 Villages are themed, hands-on spaces run by the community — making, kids&apos;
                 coding, cyber, games and more. Huge thanks to everyone who ran a village in
                 2026: you made the day. Got an idea for one? We&apos;d love to host it.
               </p>
-              <div className="btn-row">
-                <a className="btn btn-primary" href="https://forms.gle/2zWFfxfsPCfqbrCa7">
-                  Propose a village <span className="arrow">→</span>
-                </a>
-              </div>
             </div>
             <div className="section-media single">
               <img
@@ -179,6 +172,8 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* ----- 2026 SPONSORS ----- */}
+        <SponsorStrip />
       </main>
 
       <SiteFooter />
