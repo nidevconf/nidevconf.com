@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Villages | NIDC 2026",
     description,
     url: "https://nidevconf.com/villages",
-    images: ["/images/village.jpg"],
+    images: ["/images/village-maker.jpg"],
   },
 };
 
@@ -140,10 +140,10 @@ export default function VillagesPage() {
 
             <figure className="statement-photo">
               <img
-                src="/images/village.jpg"
+                src="/images/village-maker.jpg"
                 width="1600"
                 height="1066"
-                alt="An attendee works at a laptop beside a desktop 3D printer and reels of filament at an NIDC village stand"
+                alt="An attendee plays a pixel-art game on a monitor at the All Island Maker Mob village stand, surrounded by 3D-printed models and crochet"
               />
             </figure>
 

@@ -70,11 +70,21 @@ export default function HomePage() {
                 Thank you to every speaker and workshop host who shared their know-how in 2026.
               </p>
             </div>
-            {/* TODO: swap the placeholders for photos, e.g.
-                <img src="/images/talks.jpg" width="1600" height="1066" loading="lazy" alt="…" /> */}
             <div className="section-media pair">
-              <div className="media-placeholder" aria-hidden="true">Talk photo</div>
-              <div className="media-placeholder" aria-hidden="true">Workshop photo</div>
+              <img
+                src="/images/home-talk.jpg"
+                width="750"
+                height="1000"
+                loading="lazy"
+                alt="A speaker smiles out at the audience from the NIDC podium on the main stage at ICC Belfast"
+              />
+              <img
+                src="/images/home-workshop.jpg"
+                width="750"
+                height="1000"
+                loading="lazy"
+                alt="A workshop host points to the pin labels of a Pimoroni Pico Plus 2 board on the projector screen"
+              />
             </div>
           </div>
         </section>
@@ -89,7 +99,7 @@ export default function HomePage() {
               <p className="sec-body">
                 Villages are themed, hands-on spaces run by the community — making, kids&apos;
                 coding, cyber, games and more. Huge thanks to everyone who ran a village in
-                2026: you brought out everyone's inner child. Got an idea for one? We&apos;d love to host it.
+                2026: you brought out everyone&apos;s inner child. Got an idea for one? We&apos;d love to host it.
               </p>
             </div>
             <div className="section-media single">
@@ -123,7 +133,7 @@ export default function HomePage() {
                 width="2000"
                 height="1333"
                 loading="lazy"
-                alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
+                alt="The NIDC 2026 volunteers in pink shirts and organisers in light blue, gathered beside a Christmas tree in the ICC Belfast foyer"
               />
             </figure>
           </div>

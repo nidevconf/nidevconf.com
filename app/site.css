@@ -427,7 +427,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 12px);}
 .section-media{display:grid;gap:14px;}
 .section-media img{width:100%;height:100%;object-fit:cover;display:block;}
 .section-media.pair{grid-template-columns:1fr 1fr;}
-.section-media.pair img,.section-media.pair .media-placeholder{height:340px;}
+.section-media.pair img{height:340px;}
 .section-media.single img{aspect-ratio:3/2;}
 .section-media.wide img{aspect-ratio:2/1;}
 /* a row of small ones, however many there are */
@@ -1023,7 +1023,7 @@ footer.site .social-github{--brand:#FFFFFF;}
   .foot-grid{grid-template-columns:1fr;gap:32px;}
   .section-split{grid-template-columns:1fr;gap:var(--s4);}
   .section-split.media-left .section-media{order:0;}
-  .section-media.pair img,.section-media.pair .media-placeholder{height:300px;}
+  .section-media.pair img{height:300px;}
 }
 @media (max-width:560px){
   .section{padding:var(--s6) 0;}
@@ -1073,7 +1073,3 @@ footer.site .social-github{--brand:#FFFFFF;}
 /* speakers/volunteers "calls open later" line after villages: one line, so the
    neighbouring sections' padding is all the spacing it needs */
 .section.calls-later{padding-top:0;padding-bottom:0;}
-
-/* stand-in for a photo that hasn't been chosen yet (talks & workshops) */
-.media-placeholder{display:grid;place-items:center;border:2px dashed var(--line);
-  border-radius:var(--r);color:var(--muted);font-family:var(--mono);font-size:13px;text-align:center;}
