@@ -80,6 +80,31 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* ----- CALL FOR VILLAGES ----- */}
+        <section className="section" id="village">
+          <div className="wrap section-split">
+            <div>
+              <h2 className="sec-title">
+                Community <span className="hl">villages</span>
+              </h2>
+              <p className="sec-body">
+                Villages are themed, hands-on spaces run by the community — making, kids&apos;
+                coding, cyber, games and more. Huge thanks to everyone who ran a village in
+                2026: you brought out everyone's inner child. Got an idea for one? We&apos;d love to host it.
+              </p>
+            </div>
+            <div className="section-media single">
+              <img
+                src="/images/village.jpg"
+                width="1600"
+                height="1066"
+                loading="lazy"
+                alt="An attendee works at a laptop beside a desktop 3D printer and reels of filament at an NIDC village stand"
+              />
+            </div>
+          </div>
+        </section>
+
         {/* ----- STATEMENT BAND ----- */}
         <section className="statement" aria-label="Organised by practitioners, run by volunteers">
           <div className="wrap">
@@ -102,31 +127,6 @@ export default function HomePage() {
                 alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
               />
             </figure>
-          </div>
-        </section>
-
-        {/* ----- CALL FOR VILLAGES ----- */}
-        <section className="section" id="village">
-          <div className="wrap section-split">
-            <div>
-              <h2 className="sec-title">
-                Community <span className="hl">villages</span>
-              </h2>
-              <p className="sec-body">
-                Villages are themed, hands-on spaces run by the community — making, kids&apos;
-                coding, cyber, games and more. Huge thanks to everyone who ran a village in
-                2026: you made the day. Got an idea for one? We&apos;d love to host it.
-              </p>
-            </div>
-            <div className="section-media single">
-              <img
-                src="/images/village.jpg"
-                width="1600"
-                height="1066"
-                loading="lazy"
-                alt="An attendee works at a laptop beside a desktop 3D printer and reels of filament at an NIDC village stand"
-              />
-            </div>
           </div>
         </section>
 

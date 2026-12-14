@@ -20,14 +20,15 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://nidevconf.com"),
   title: {
     default:
-      "NIDC 2026 — Northern Ireland Developer Conference · 21 Nov, International Convention Centre Belfast",
-    template: "%s | NIDC 2026 — Northern Ireland Developer Conference",
+      "NIDC 2027 — Northern Ireland Developer Conference",
+    template: "%s | NIDC 2027 — Northern Ireland Developer Conference",
   },
   description:
     "NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between. Saturday 21 November 2026, International Convention Centre Belfast.",
   keywords: [
     "NIDC",
     "NIDC 2026",
+    "NIDC 2027",
     "Northern Ireland Developer Conference",
     "Northern Ireland Developers Conference",
     "Belfast tech conference",
@@ -52,9 +53,9 @@ export const metadata: Metadata = {
     "tech networking Belfast",
   ],
   openGraph: {
-    title: "NIDC 2026 — Northern Ireland Developer Conference",
+    title: "NIDC 2027 — Northern Ireland Developer Conference",
     description:
-      "The event of the year for the tech community — celebrating 10 years. Saturday 21 November 2026, International Convention Centre Belfast.",
+      "The event of the year for the tech community. 2027 date to be announced.",
     url: "https://nidevconf.com",
     siteName: "NIDC — Northern Ireland Developer Conference",
     type: "website",
@@ -73,9 +74,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NIDC 2026 — Northern Ireland Developer Conference",
+    title: "NIDC 2027 — Northern Ireland Developer Conference",
     description:
-      "The event of the year for the tech community — celebrating 10 years. Saturday 21 November 2026, International Convention Centre Belfast.",
+      "The event of the year for the tech community. 2027 date to be announced.",
     images: ["/opengraph-image.jpg"],
   },
   robots: {
@@ -103,9 +104,9 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Event",
-  name: "NIDC 2026 — Northern Ireland Developer Conference",
+  name: "NIDC 2027 — Northern Ireland Developer Conference",
   description:
-    "The event of the year for the tech community, celebrating 10 years. NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between.",
+    "The event of the year for the tech community. NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between.",
   startDate: "2026-11-21T08:00:00+00:00",
   endDate: "2026-11-21T17:10:00+00:00",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
