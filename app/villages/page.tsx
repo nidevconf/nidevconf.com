@@ -4,8 +4,6 @@ import Lightbox from "../_components/Lightbox";
 import SiteFooter from "../_components/SiteFooter";
 import SiteHeader from "../_components/SiteHeader";
 
-const FORM = "https://forms.gle/2zWFfxfsPCfqbrCa7";
-
 const description =
   "Villages are themed, hands-on spaces run by the community at NIDC on Saturday, 21st November 2026 at the ICC Belfast.";
 
@@ -211,11 +209,6 @@ export default function VillagesPage() {
               ))}
             </ul>
 
-            <div className="prose">
-              <p className="also">
-                Got an idea for a village? <a href={FORM}>Propose one</a>.
-              </p>
-            </div>
           </div>
         </section>
       </main>
