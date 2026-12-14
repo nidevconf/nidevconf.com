@@ -94,11 +94,11 @@ export default function HomePage() {
             </div>
             <div className="section-media single">
               <img
-                src="/images/village.jpg"
+                src="/images/village-maker.jpg"
                 width="1600"
                 height="1066"
                 loading="lazy"
-                alt="An attendee works at a laptop beside a desktop 3D printer and reels of filament at an NIDC village stand"
+                alt="An attendee plays a pixel-art game on a monitor at the All Island Maker Mob village stand, surrounded by 3D-printed models and crochet"
               />
             </div>
           </div>
