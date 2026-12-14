@@ -1077,7 +1077,3 @@ footer.site .social-github{--brand:#FFFFFF;}
 /* stand-in for a photo that hasn't been chosen yet (talks & workshops) */
 .media-placeholder{display:grid;place-items:center;border:2px dashed var(--line);
   border-radius:var(--r);color:var(--muted);font-family:var(--mono);font-size:13px;text-align:center;}
-
-/* sponsor logos as the last thing on the home page: room before the footer */
-main > .sponsor-strips:last-child{padding-bottom:var(--s7);}
-@media (max-width:560px){main > .sponsor-strips:last-child{padding-bottom:var(--s6);}}

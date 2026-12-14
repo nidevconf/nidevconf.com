@@ -58,13 +58,6 @@ export default function HomePage() {
       {/* ================= MAIN ================= */}
       <main id="main-content">
 
-        {/* ----- NIDC 2027 LOADING ----- */}
-        <section className="section">
-          <div className="wrap">
-            <LoadingNidc2027 />
-          </div>
-        </section>
-
         {/* ----- TALKS & WORKSHOPS ----- */}
         <section className="section" id="talks">
           <div className="wrap section-split">
@@ -87,26 +80,28 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ----- CALL FOR SPONSORS ----- */}
-        <section className="section" id="sponsor">
-          <div className="wrap section-split media-left">
-            <div>
-              <h2 className="sec-title">
-                Put your brand in the <span className="hl">room</span>.
-              </h2>
-              <p className="sec-body">
-                Get in touch at <a href="mailto:sponsors@nidevconf.com">sponsors@nidevconf.com</a>
-              </p>
-            </div>
-            <div className="section-media single">
+        {/* ----- STATEMENT BAND ----- */}
+        <section className="statement" aria-label="Organised by practitioners, run by volunteers">
+          <div className="wrap">
+            <h2>
+              Organised by{" "}
+              <span className="nobr">
+                <span className="hl">Practitioners</span>,
+              </span>{" "}
+              run by{" "}
+              <span className="nobr">
+                <span className="hl hl-y">Volunteers</span>.
+              </span>
+            </h2>
+            <figure className="statement-photo">
               <img
-                src="/images/sponsors.jpg"
-                width="1600"
-                height="1066"
+                src="/images/volunteers/volunteers-2026.jpg"
+                width="2000"
+                height="1333"
                 loading="lazy"
-                alt="Attendees chatting at a village stand at NIDC 2025"
+                alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
               />
-            </div>
+            </figure>
           </div>
         </section>
 
@@ -147,33 +142,38 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ----- STATEMENT BAND ----- */}
-        <section className="statement" aria-label="Organised by practitioners, run by volunteers">
-          <div className="wrap">
-            <h2>
-              Organised by{" "}
-              <span className="nobr">
-                <span className="hl">Practitioners</span>,
-              </span>{" "}
-              run by{" "}
-              <span className="nobr">
-                <span className="hl hl-y">Volunteers</span>.
-              </span>
-            </h2>
-            <figure className="statement-photo">
+        {/* ----- CALL FOR SPONSORS ----- */}
+        <section className="section" id="sponsor">
+          <div className="wrap section-split media-left">
+            <div>
+              <h2 className="sec-title">
+                Put your brand in the <span className="hl">room</span>.
+              </h2>
+              <p className="sec-body">
+                Get in touch at <a href="mailto:sponsors@nidevconf.com">sponsors@nidevconf.com</a>
+              </p>
+            </div>
+            <div className="section-media single">
               <img
-                src="/images/volunteers/volunteers-2026.jpg"
-                width="2000"
-                height="1333"
+                src="/images/sponsors.jpg"
+                width="1600"
+                height="1066"
                 loading="lazy"
-                alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
+                alt="Attendees chatting at a village stand at NIDC 2025"
               />
-            </figure>
+            </div>
           </div>
         </section>
 
         {/* ----- 2026 SPONSORS ----- */}
         <SponsorStrip />
+
+        {/* ----- NIDC 2027 LOADING ----- */}
+        <section className="section">
+          <div className="wrap">
+            <LoadingNidc2027 />
+          </div>
+        </section>
       </main>
 
       <SiteFooter />

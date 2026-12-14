@@ -136,9 +136,6 @@ export default function VillagesPage() {
               <a className="btn btn-primary" href="#retro">
                 Meet the villages <span className="arrow">→</span>
               </a>
-              <a className="btn btn-secondary" href={FORM}>
-                Propose a village
-              </a>
             </div>
 
             <figure className="statement-photo">
