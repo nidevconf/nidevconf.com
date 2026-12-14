@@ -158,7 +158,7 @@ export default function HomePage() {
                 width="1600"
                 height="1066"
                 loading="lazy"
-                alt="Attendees chatting at a village stand at NIDC 2025"
+                alt="An attendee plays a Space Invaders arcade machine at the Gearset sponsor stand while Gearset staff chat with visitors"
               />
             </div>
           </div>
