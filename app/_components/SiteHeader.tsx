@@ -20,9 +20,6 @@ export default function SiteHeader() {
           <Link href="/villages">Villages</Link>
           <Link href="/volunteers">Volunteer</Link>
           <Link href="/#sponsor">Sponsor</Link>
-          <Link className="btn btn-primary" href="/#tickets">
-            Get tickets
-          </Link>
         </nav>
       </div>
     </header>
