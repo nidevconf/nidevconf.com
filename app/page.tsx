@@ -82,6 +82,31 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* ----- CALL FOR SPONSORS ----- */}
+        <section className="section" id="sponsor">
+          <div className="wrap section-split media-left">
+            <div>
+              <h2 className="sec-title">
+                Put your brand in the <span className="hl">room</span>.
+              </h2>
+              <p className="sec-body">
+                Get in touch at <a href="mailto:sponsors@nidevconf.com">sponsors@nidevconf.com</a>
+              </p>
+            </div>
+            <div className="section-media single">
+              <img
+                src="/images/sponsors.jpg"
+                width="1600"
+                height="1066"
+                loading="lazy"
+                alt="Attendees chatting at a village stand at NIDC 2025"
+              />
+            </div>
+          </div>
+        </section>
+
+        <SponsorStrip />
+
         {/* ----- CALL FOR VILLAGES ----- */}
         <section className="section" id="village">
           <div className="wrap section-split">
@@ -111,30 +136,16 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ----- CALL FOR SPONSORS ----- */}
-        <section className="section" id="sponsor">
-          <div className="wrap section-split media-left">
-            <div>
-              <h2 className="sec-title">
-                Put your brand in the <span className="hl">room</span>.
-              </h2>
-              <p className="sec-body">
-                Get in touch at <a href="mailto:sponsors@nidevconf.com">sponsors@nidevconf.com</a>
-              </p>
-            </div>
-            <div className="section-media single">
-              <img
-                src="/images/sponsors.jpg"
-                width="1600"
-                height="1066"
-                loading="lazy"
-                alt="Attendees chatting at a village stand at NIDC 2025"
-              />
-            </div>
+        {/* ----- SPEAKERS & VOLUNTEERS: calls not open yet ----- */}
+        <section className="section calls-later">
+          <div className="wrap section-centered">
+            <p className="sec-body">
+              Fancy speaking or volunteering at NIDC 2027? Calls open later in the year.{" "}
+              <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> to
+              hear first.
+            </p>
           </div>
         </section>
-
-        <SponsorStrip />
 
         {/* ----- STATEMENT BAND ----- */}
         <section className="statement" aria-label="Organised by practitioners, run by volunteers">
@@ -158,11 +169,6 @@ export default function HomePage() {
                 alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
               />
             </figure>
-            <p className="sec-body statement-note">
-              Fancy speaking or volunteering at NIDC 2027? Calls open later in the year.{" "}
-              <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> to
-              hear first.
-            </p>
           </div>
         </section>
 

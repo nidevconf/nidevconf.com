@@ -704,8 +704,6 @@ body:has(.talk-dialog[open]){overflow:hidden;}
 .statement-photo{margin:var(--s5) 0 0;overflow:hidden;}
 .statement-photo img{display:block;width:100%;height:clamp(260px,40vw,460px);
   object-fit:cover;object-position:center 28%;}
-/* speakers/volunteers "coming later" line under the volunteer photo */
-.statement-note{margin-top:var(--s4);}
 
 /* ============================================================
    FOOTER
@@ -1127,3 +1125,7 @@ footer.site .social-github{--brand:#FFFFFF;}
   .talks-poster img,.talks-item{transition:none;}
   .talks-poster:hover img{transform:none;}
 }
+
+/* speakers/volunteers "calls open later" line after villages: one line, so the
+   neighbouring sections' padding is all the spacing it needs */
+.section.calls-later{padding-top:0;padding-bottom:0;}
