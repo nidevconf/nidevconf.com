@@ -43,10 +43,10 @@ export default function VolunteersPage() {
 
             <figure className="statement-photo">
               <img
-                src="/images/volunteers.jpg"
+                src="/images/volunteers/team-2026.jpg"
                 width="2000"
                 height="1333"
-                alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
+                alt="The NIDC 2026 volunteers in pink shirts and organisers in light blue cheering with arms raised in the ICC Belfast foyer"
               />
             </figure>
 
@@ -89,8 +89,8 @@ export default function VolunteersPage() {
               <Lightbox
                 photos={[
                   {
-                    src: "/images/volunteers/help-desk.jpg",
-                    alt: "A volunteer in a pink VOLUNTEER shirt at the help desk, an attendee picking pens from a case",
+                    src: "/images/volunteers/help-desk-2026.jpg",
+                    alt: "A volunteer in a pink NIDC 2026 shirt at the help desk, sorting pens from a tub while an attendee waits",
                   },
                   {
                     src: "/images/volunteers/trolley.jpg",
@@ -123,8 +123,8 @@ export default function VolunteersPage() {
                     alt: "Art at the International Convention Centre Belfast podium, mid-sentence, hands out",
                   },
                   {
-                    src: "/images/volunteers/podium-glasses.jpg",
-                    alt: "A track host at the podium introducing the next talk",
+                    src: "/images/volunteers/audience-2026.jpg",
+                    alt: "The audience applauding at the end of a talk in the main hall",
                   },
                   {
                     src: "/images/volunteers/podium-portrait.jpg",
@@ -155,8 +155,8 @@ export default function VolunteersPage() {
                     alt: "Two organisers in pink shirts giving a thumbs up in the foyer",
                   },
                   {
-                    src: "/images/volunteers/three.jpg",
-                    alt: "Three volunteers in pink NIDC shirts grinning in the exhibition hall",
+                    src: "/images/volunteers/three-2026.jpg",
+                    alt: "Three volunteers in pink NIDC 2026 shirts smiling by the window, fairy lights behind them",
                   },
                   {
                     src: "/images/volunteers/unicorn.jpg",
