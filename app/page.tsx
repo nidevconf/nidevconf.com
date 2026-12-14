@@ -8,6 +8,8 @@ import HeroVideo from "./_components/HeroVideo";
 import TiltBadge from "./_components/TiltBadge";
 import SponsorStrip from "./_components/SponsorStrip";
 import LoadingNidc2027 from "./_components/LoadingNidc2027";
+import TalksPlayer from "./_components/TalksPlayer";
+import { TALKS_2026, TALKS_2026_PLAYLIST } from "./_data/talks2026";
 
 const REGISTER_INTEREST = "https://ti.to/nidc/nidc-2026-10th-anniversary#register-interest";
 
@@ -57,6 +59,21 @@ export default function HomePage() {
 
       {/* ================= MAIN ================= */}
       <main id="main-content">
+
+        {/* ----- TALKS ----- */}
+        <section className="section" id="talks">
+          <div className="wrap">
+            <div className="section-centered">
+              <h2 className="sec-title">
+                Missed 2026? <span className="hl">Catch up</span> here
+              </h2>
+              <p className="sec-lead">
+                All 38 talks and lightning talks, from Quarkus to quantum to Pokémon Red.
+              </p>
+            </div>
+            <TalksPlayer talks={TALKS_2026} playlist={TALKS_2026_PLAYLIST} />
+          </div>
+        </section>
 
         {/* ----- NIDC 2027 LOADING ----- */}
         <section className="section">
