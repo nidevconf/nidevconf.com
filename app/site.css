@@ -1043,12 +1043,6 @@ footer.site .social-github{--brand:#FFFFFF;}
 @media (max-width:560px){.feedback-frame{height:2900px;}}
 .feedback-frame + .sec-lead{margin-top:16px;}
 
-/* /maps: one block per level, centred like the other call pages */
-.venue-map{margin-top:56px;scroll-margin-top:96px;}
-.venue-map .sec-title{font-size:clamp(26px,4vw,36px);text-align:center;}
-.venue-map .sec-lead{margin:8px auto 0;text-align:center;}
-.venue-map-link{display:block;margin-top:20px;}
-.venue-map-link img{display:block;width:100%;height:auto;border-radius:var(--r);}
 
 /* NIDC 2027 "loading" joke under the agenda: a fake build that sticks at 99% */
 .loading-nidc{margin:0 auto;max-width:640px;text-align:left;}

@@ -12,7 +12,6 @@ const UPDATED = {
   home: "2026-12-14",
   volunteers: "2026-11-04",
   villages: "2026-12-14",
-  maps: "2026-11-19",
   feedback: "2026-11-19",
   /** the 2026 session pages: an archive now, so this only moves if sessions.json does */
   sessions: "2026-11-19",
@@ -39,12 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(UPDATED.villages),
       changeFrequency: "monthly",
       priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/maps`,
-      lastModified: new Date(UPDATED.maps),
-      changeFrequency: "monthly",
-      priority: 0.6,
     },
     {
       url: `${baseUrl}/feedback`,
