@@ -5,7 +5,7 @@ import SiteFooter from "../_components/SiteFooter";
 import SiteHeader from "../_components/SiteHeader";
 
 const description =
-  "NIDC is run by volunteers. Give us a hand on Saturday, 21st November 2026 at the International Convention Centre Belfast.";
+  "NIDC is run by volunteers. Applications for NIDC 2027 open later in the year, with a free ticket and a snazzy t-shirt for every volunteer.";
 
 export const metadata: Metadata = {
   title: "Call for Volunteers",
@@ -34,11 +34,13 @@ export default function VolunteersPage() {
               Call for <span className="hl">volunteers</span>.
             </h1>
             <p className="sec-lead">
-              NIDC is back babyyyy. Thanks to everyone who’s part of the team making it happen.
+              Fancy seeing NIDC from the other side of the lanyard? Volunteers get a free ticket
+              and a snazzy t-shirt, and the craic is mighty.
             </p>
             <p className="sec-lead">
-              <strong>Volunteer applications are now closed.</strong> Thank you to everyone who
-              applied!
+              <strong>Volunteer applications for NIDC 2027 aren’t open yet.</strong>{" "}
+              <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> and
+              we’ll give you a shout when they are.
             </p>
 
             <figure className="statement-photo">
@@ -194,11 +196,12 @@ export default function VolunteersPage() {
                 ]}
               />
 
-              <h2 id="signup">Applications closed</h2>
+              <h2 id="signup">Applications open later in the year</h2>
               <p>
-                Volunteer applications for NIDC 2026 are now closed. A huge thank you to everyone
-                who applied. If you signed up, we’ll be in touch with the details. See you on the
-                day!
+                Volunteer applications for NIDC 2027 aren’t open yet. When they are, the sign-up
+                will be right here, and there’s a free ticket and a snazzy t-shirt in it for you.{" "}
+                <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> to
+                hear first.
               </p>
               <p>
                 If you have any questions, contact us at{" "}
