@@ -91,7 +91,7 @@ export default function HomePage() {
 
         {/* ----- CALL FOR VILLAGES ----- */}
         <section className="section" id="village">
-          <div className="wrap section-split">
+          <div className="wrap section-split media-left">
             <div>
               <h2 className="sec-title">
                 Community <span className="hl">villages</span>
@@ -153,7 +153,7 @@ export default function HomePage() {
 
         {/* ----- CALL FOR SPONSORS ----- */}
         <section className="section" id="sponsor">
-          <div className="wrap section-split media-left">
+          <div className="wrap section-split">
             <div>
               <h2 className="sec-title">
                 Put your brand in the <span className="hl">room</span>.
