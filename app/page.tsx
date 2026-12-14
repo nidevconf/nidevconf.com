@@ -131,9 +131,6 @@ export default function HomePage() {
 
         <SponsorStrip />
 
-        {/* ----- TICKETS ----- */}
-        <Tickets id="tickets" />
-
         {/* ----- STATEMENT BAND ----- */}
         <section className="statement" aria-label="Organised by practitioners, run by volunteers">
           <div className="wrap">
@@ -149,7 +146,7 @@ export default function HomePage() {
             </h2>
             <figure className="statement-photo">
               <img
-                src="/images/volunteers.jpg"
+                src="/images/volunteers/volunteers-2026.jpg"
                 width="2000"
                 height="1333"
                 loading="lazy"
