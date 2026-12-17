@@ -4,10 +4,8 @@ import Lightbox from "../_components/Lightbox";
 import SiteFooter from "../_components/SiteFooter";
 import SiteHeader from "../_components/SiteHeader";
 
-const FORM = "https://forms.gle/2zWFfxfsPCfqbrCa7";
-
 const description =
-  "Villages are themed, hands-on spaces run by the community at NIDC on Saturday, 21st November 2026 at the International Convention Centre Belfast.";
+  "Villages are themed, hands-on spaces run by the community at NIDC on Saturday, 21st November 2026 at the ICC Belfast.";
 
 export const metadata: Metadata = {
   title: "Villages",
@@ -18,7 +16,7 @@ export const metadata: Metadata = {
     title: "Villages | NIDC 2026",
     description,
     url: "https://nidevconf.com/villages",
-    images: ["/images/village.jpg"],
+    images: ["/images/village-maker.jpg"],
   },
 };
 
@@ -136,17 +134,14 @@ export default function VillagesPage() {
               <a className="btn btn-primary" href="#retro">
                 Meet the villages <span className="arrow">→</span>
               </a>
-              <a className="btn btn-secondary" href={FORM}>
-                Propose a village
-              </a>
             </div>
 
             <figure className="statement-photo">
               <img
-                src="/images/village.jpg"
+                src="/images/village-maker.jpg"
                 width="1600"
                 height="1066"
-                alt="An attendee works at a laptop beside a desktop 3D printer and reels of filament at an NIDC village stand"
+                alt="An attendee plays a pixel-art game on a monitor at the All Island Maker Mob village stand, surrounded by 3D-printed models and crochet"
               />
             </figure>
 
@@ -214,11 +209,6 @@ export default function VillagesPage() {
               ))}
             </ul>
 
-            <div className="prose">
-              <p className="also">
-                Got an idea for a village? <a href={FORM}>Propose one</a>.
-              </p>
-            </div>
           </div>
         </section>
       </main>

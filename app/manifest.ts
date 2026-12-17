@@ -4,10 +4,10 @@ export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "NIDC 2026 — Northern Ireland Developer Conference",
-    short_name: "NIDC 2026",
+    name: "NIDC — Northern Ireland Developer Conference",
+    short_name: "NIDC",
     description:
-      "Event of the year for the tech community — celebrating 10 years. Saturday 21 November 2026 at International Convention Centre Belfast.",
+      "The event of the year for the tech community. NIDC 2027 date to be announced.",
     start_url: "/",
     display: "standalone",
     background_color: "#FBFBFB",

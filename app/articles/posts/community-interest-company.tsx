@@ -596,7 +596,7 @@ const article: Article = {
         childcare, are on sale.
       </p>
       <div className="btn-row">
-        <Link className="btn btn-ghost" href="/#agenda">
+        <Link className="btn btn-ghost" href="https://agenda.nidevconf.com/agenda">
           See the agenda <span className="arrow">→</span>
         </Link>
       </div>
@@ -612,7 +612,7 @@ const article: Article = {
         </div>
         <div className="ticket-tear" aria-hidden />
         <div className="ticket-stub">
-          <Link className="btn ticket-btn" href="/#tickets">
+          <Link className="btn ticket-btn" href="https://ti.to/nidc/nidc-2026-10th-anniversary">
             Get tickets <span className="arrow">→</span>
           </Link>
         </div>
