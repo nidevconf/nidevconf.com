@@ -34,8 +34,6 @@ export default function HomePage() {
             </span>
           </p>
 
-          <p className="when">Thanks a million to everyone who made 2026 happen.</p>
-
           <div className="btn-row">
             <a className="btn btn-primary" href={REGISTER_INTEREST}>
               Put me down for 2027
