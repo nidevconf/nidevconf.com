@@ -1054,7 +1054,7 @@ footer.site .social-github{--brand:#FFFFFF;}
   box-sizing:border-box;height:9.6em;overflow:hidden;
   display:flex;flex-direction:column;justify-content:flex-end;}
 @media (max-width:560px){.loading-nidc-log{height:18.5em;}}
-.loading-nidc-log li{overflow-wrap:anywhere;}
+.loading-nidc-log li{overflow-wrap:anywhere;white-space:pre-wrap;} /* keeps npm-style indents */
 .loading-nidc-warn{color:var(--pink-dk);}
 .loading-nidc-meter{display:flex;align-items:center;gap:12px;padding:6px 16px 0;}
 .loading-nidc-track{flex:1;height:10px;border-radius:var(--r-pill);background:var(--line);overflow:hidden;}

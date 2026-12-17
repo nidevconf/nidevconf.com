@@ -17,7 +17,7 @@ const LOG: [number, string][] = [
   [26, "added 700 techies, 0 vulnerabilities (allegedly)"],
   [42, "npm run build"],
   [58, "compiling agenda... TODO: more coffee"],
-  [80, "warn: deprecated: Wi-Fi password \"fifteens\""],  
+  [80, "warn: deprecated: Wi-Fi password \"fifteens\""],
   [87, "18 packages are looking for funding"],
   [88, "  email `sponsors@nidevconf.com` for details"],
   [99, "stuck at 99%: waiting on a merge conflict in the coffee queue"],
