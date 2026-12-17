@@ -38,6 +38,11 @@ export default function SiteFooter() {
             </div>
 
             <div>
+              <h4>Archive</h4>
+              <Link href="/archive/2026-schedule">2026 Schedule</Link>
+            </div>
+
+            <div>
               <h4>Follow us</h4>
               <SocialLinks />
             </div>
