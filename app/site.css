@@ -1044,7 +1044,7 @@ footer.site .social-github{--brand:#FFFFFF;}
 .feedback-frame + .sec-lead{margin-top:16px;}
 
 
-/* NIDC 2027 "loading" joke under the agenda: a fake build that sticks at 99% */
+/* NIDC 2027 "loading" joke at the end of the home page: a fake build that sticks at 99% */
 .loading-nidc{margin:0 auto;max-width:640px;text-align:left;}
 .loading-nidc-term{border:1px solid var(--line);border-radius:var(--r);background:var(--field);
   overflow:hidden;font-size:14px;line-height:1.6;color:var(--ink);}
@@ -1062,7 +1062,6 @@ footer.site .social-github{--brand:#FFFFFF;}
   transition:width .15s linear;}
 .loading-nidc-pct{min-width:3ch;text-align:right;font-weight:500;}
 .loading-nidc-title{margin:0;padding:12px 16px 16px;font-weight:600;font-size:16px;}
-.loading-nidc-note{margin-top:12px;text-align:center;color:var(--muted);font-size:14px;}
 @media (prefers-reduced-motion:reduce){.loading-nidc-fill{transition:none;}}
 
 /* speakers/volunteers "calls open later" line after villages: one line, so the
