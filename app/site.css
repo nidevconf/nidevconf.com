@@ -54,7 +54,7 @@
   /* Measured height of the sticky header: 16px padding + a 41px nav button + 16px.
      Three places need to agree on it — the hero's viewport maths, and the
      scroll-margin that keeps anchored sections from landing underneath it. */
-  --header-h:73px;
+  --header-h:64px;
 
   /* --ink again, captured here so a card that repaints its own --ink for its
      text can still find the original for its background */
@@ -209,7 +209,7 @@ ul{margin:0;}
    ============================================================ */
 .site-header{position:sticky;top:0;z-index:50;background:var(--bg);}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;
-  gap:16px;padding-top:16px;padding-bottom:16px;
+  gap:16px;padding-top:12px;padding-bottom:12px;
   box-sizing:border-box;min-height:var(--header-h);} /* the hero, sticky bits and anchor offsets all assume this height */
 .site-header .nav-links{display:flex;gap:26px;align-items:center;flex-wrap:wrap;}
 /* :not(.btn) or this outranks .btn-primary and repaints the CTA's white type */

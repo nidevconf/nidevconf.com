@@ -10,7 +10,7 @@ export default function SiteHeader() {
         <Link
           href="/"
           className="logo"
-          style={{ "--logo-h": "56px" } as CSSProperties}
+          style={{ "--logo-h": "48px" } as CSSProperties}
           aria-label="NIDC home"
         >
           <img className="logo-word" src="/images/nidc-wordmark.png" alt="" aria-hidden />
