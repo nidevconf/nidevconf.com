@@ -66,7 +66,7 @@ export default function HomePage() {
                 Talks and <span className="hl">workshops</span>
               </h2>
               <p className="sec-body">
-                Technical talks and hands-on workshops on software, cloud, data, UX, Pokemon, Irish trad music, security, AI and everything in between.
+                Technical talks and hands-on workshops on software, cloud, Pokemon, data, design, Irish trad music, security, AI, spicy incidents and everything in between.
                 Thank you to every speaker and workshop host who shared their know-how in 2026.
               </p>
             </div>
