@@ -54,7 +54,7 @@ export default async function SessionPage({ params }: Params) {
         <article className="section session">
           <div className="wrap page-wrap">
             <p className="page-eyebrow">
-              <Link href="/#agenda">
+              <Link href="https://agenda.nidevconf.com/agenda">
                 <span className="prompt">{"<"}</span> Agenda
               </Link>
             </p>

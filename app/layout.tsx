@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: {
     default:
       "NIDC 2027 — Northern Ireland Developer Conference",
-    template: "%s | NIDC 2027 — Northern Ireland Developer Conference",
+    template: "%s | NIDC — Northern Ireland Developer Conference",
   },
   description:
     "NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between. NIDC 2027 date to be announced.",

@@ -13,10 +13,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://nidevconf.com/volunteers" },
   // openGraph does not merge with the layout's, so the image comes along again
   openGraph: {
-    title: "Call for Volunteers | NIDC 2026",
+    title: "Call for Volunteers | NIDC 2027",
     description,
     url: "https://nidevconf.com/volunteers",
-    images: ["/images/volunteers.jpg"],
+    images: ["/images/volunteers/team-2026.jpg"],
   },
 };
 
