@@ -34,10 +34,6 @@ export default function VolunteersPage() {
               Call for <span className="hl">volunteers</span>.
             </h1>
             <p className="sec-lead">
-              Fancy seeing NIDC from the other side of the lanyard? Volunteers get a free ticket
-              and a snazzy t-shirt, and the craic is mighty.
-            </p>
-            <p className="sec-lead">
               <strong>Volunteer applications for NIDC 2027 aren’t open yet.</strong>{" "}
               <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> and
               we’ll give you a shout when they are.
