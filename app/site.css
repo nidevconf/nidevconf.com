@@ -158,6 +158,10 @@ ul{margin:0;}
 /* real brand lockup: <> mark + NIDC wordmark (set height via --logo-h) */
 .logo{display:inline-flex;align-items:center;gap:11px;text-decoration:none;line-height:0;}
 .logo img{display:block;width:auto;height:var(--logo-h,22px);}
+/* The wordmark PNG is mostly padding: the letters fill rows 53-296 of 430. In
+   the header, trim that padding off the layout box with negative margins so a
+   big logo doesn't make the header taller than --header-h. */
+.site-header .logo img{margin:calc(var(--logo-h) * -0.123) 0 calc(var(--logo-h) * -0.312);}
 
 /* terminal flavour — monospace (agenda times, read time), pink prompt + blinking cursor */
 .mono{font-family:var(--mono);}
