@@ -39,6 +39,8 @@ app/
                         # URLs: never change one once published.
   volunteers/           # Call for volunteers (/volunteers): the sign-up form,
                         # and photos of the crew at work
+  archive/              # Past editions: /archive/2026-schedule reuses the
+                        # Schedule component to keep the 2026 agenda online
   feedback/             # Feedback (/feedback): the embedded Google Form. Its
                         # iframe height lives in site.css (.feedback-frame)
   opportunities/        # Volunteer roles board (/opportunities) and one page
