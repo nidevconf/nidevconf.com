@@ -20,14 +20,15 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://nidevconf.com"),
   title: {
     default:
-      "NIDC 2026 — Northern Ireland Developer Conference · 21 Nov, International Convention Centre Belfast",
-    template: "%s | NIDC 2026 — Northern Ireland Developer Conference",
+      "NIDC 2027 — Northern Ireland Developer Conference",
+    template: "%s | NIDC — Northern Ireland Developer Conference",
   },
   description:
-    "NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between. Saturday 21 November 2026, International Convention Centre Belfast.",
+    "NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between. NIDC 2027 date to be announced.",
   keywords: [
     "NIDC",
     "NIDC 2026",
+    "NIDC 2027",
     "Northern Ireland Developer Conference",
     "Northern Ireland Developers Conference",
     "Belfast tech conference",
@@ -52,9 +53,9 @@ export const metadata: Metadata = {
     "tech networking Belfast",
   ],
   openGraph: {
-    title: "NIDC 2026 — Northern Ireland Developer Conference",
+    title: "NIDC 2027 — Northern Ireland Developer Conference",
     description:
-      "The event of the year for the tech community — celebrating 10 years. Saturday 21 November 2026, International Convention Centre Belfast.",
+      "The event of the year for the tech community. 2027 date to be announced.",
     url: "https://nidevconf.com",
     siteName: "NIDC — Northern Ireland Developer Conference",
     type: "website",
@@ -73,9 +74,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NIDC 2026 — Northern Ireland Developer Conference",
+    title: "NIDC 2027 — Northern Ireland Developer Conference",
     description:
-      "The event of the year for the tech community — celebrating 10 years. Saturday 21 November 2026, International Convention Centre Belfast.",
+      "The event of the year for the tech community. 2027 date to be announced.",
     images: ["/opengraph-image.jpg"],
   },
   robots: {
@@ -100,56 +101,79 @@ export const metadata: Metadata = {
   },
 };
 
+/* Structured data for search engines and AI assistants. Until NIDC 2027 has a
+   confirmed date and venue, this describes NIDC as an annual series and lists
+   2026 as a past edition: no future date, no venue, no ticket offer. When 2027
+   is confirmed, add it as another Event in subEvent (with offers) and point the
+   series' description at it. */
+const ORG_ID = "https://nidevconf.com/#organization";
+const SERIES_ID = "https://nidevconf.com/#series";
+
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Event",
-  name: "NIDC 2026 — Northern Ireland Developer Conference",
-  description:
-    "The event of the year for the tech community, celebrating 10 years. NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between.",
-  startDate: "2026-11-21T08:00:00+00:00",
-  endDate: "2026-11-21T17:10:00+00:00",
-  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-  eventStatus: "https://schema.org/EventScheduled",
-  location: {
-    "@type": "Place",
-    name: "International Convention Centre Belfast (Waterfront Hall)",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "2 Lanyon Place",
-      addressLocality: "Belfast",
-      addressRegion: "Northern Ireland",
-      postalCode: "BT1 3WH",
-      addressCountry: "GB",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": ORG_ID,
+      name: "Northern Ireland Developer Conference",
+      alternateName: "NIDC",
+      url: "https://nidevconf.com",
+      logo: "https://nidevconf.com/icon-512.png",
+      email: "organisers@nidevconf.com",
+      sameAs: [
+        "https://www.youtube.com/nidevconf",
+        "https://www.tiktok.com/@nidevconf",
+        "https://www.linkedin.com/company/nidevconf",
+        "https://www.instagram.com/nidevconf/",
+        "https://github.com/nidevconf",
+      ],
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 54.597805,
-      longitude: -5.92024,
+    {
+      "@type": "EventSeries",
+      "@id": SERIES_ID,
+      name: "NIDC — Northern Ireland Developer Conference",
+      description:
+        "An annual community-run tech conference in Belfast. NIDC gathers enthusiasts, students, and professionals across software, product, cloud, data, UX, games, infrastructure, open source, security, AI, and everything in between. The NIDC 2027 date is to be announced.",
+      url: "https://nidevconf.com",
+      image: "https://nidevconf.com/opengraph-image.jpg",
+      organizer: { "@id": ORG_ID },
+      inLanguage: "en-GB",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      subEvent: [
+        {
+          "@type": "Event",
+          name: "NIDC 2026 — 10th anniversary",
+          description:
+            "The tenth Northern Ireland Developer Conference: technical talks, workshops and community villages.",
+          startDate: "2026-11-21T08:00:00+00:00",
+          endDate: "2026-11-21T17:10:00+00:00",
+          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+          eventStatus: "https://schema.org/EventScheduled",
+          location: {
+            "@type": "Place",
+            name: "International Convention Centre Belfast (Waterfront Hall)",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "2 Lanyon Place",
+              addressLocality: "Belfast",
+              addressRegion: "Northern Ireland",
+              postalCode: "BT1 3WH",
+              addressCountry: "GB",
+            },
+            geo: {
+              "@type": "GeoCoordinates",
+              latitude: 54.597805,
+              longitude: -5.92024,
+            },
+          },
+          organizer: { "@id": ORG_ID },
+          superEvent: { "@id": SERIES_ID },
+          image: "https://nidevconf.com/opengraph-image.jpg",
+          url: "https://nidevconf.com",
+        },
+      ],
     },
-  },
-  organizer: {
-    "@type": "Organization",
-    name: "Northern Ireland Developer Conference",
-    url: "https://nidevconf.com",
-    sameAs: [
-      "https://www.youtube.com/nidevconf",
-      "https://www.tiktok.com/@nidevconf",
-      "https://www.linkedin.com/company/nidevconf",
-      "https://www.instagram.com/nidevconf/",
-      "https://github.com/nidevconf",
-    ],
-  },
-  offers: {
-    "@type": "Offer",
-    url: "https://ti.to/nidc/nidc-2026-10th-anniversary",
-    availability: "https://schema.org/InStock",
-    priceCurrency: "GBP",
-  },
-  image: "https://nidevconf.com/opengraph-image.jpg",
-  url: "https://nidevconf.com",
-  inLanguage: "en-GB",
-  typicalAgeRange: "16+",
-  isAccessibleForFree: false,
+  ],
 };
 
 export default function RootLayout({

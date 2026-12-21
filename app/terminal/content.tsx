@@ -206,7 +206,7 @@ const COMMANDS: Record<
       "Transporting you to the agenda...",
     ],
     color: CLR.green,
-    link: "/#agenda",
+    link: "https://agenda.nidevconf.com/agenda",
   },
   SPEAKERS: {
     response: [

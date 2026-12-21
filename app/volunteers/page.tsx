@@ -5,7 +5,7 @@ import SiteFooter from "../_components/SiteFooter";
 import SiteHeader from "../_components/SiteHeader";
 
 const description =
-  "NIDC is run by volunteers. Give us a hand on Saturday, 21st November 2026 at the International Convention Centre Belfast.";
+  "NIDC is run by volunteers. Applications for NIDC 2027 open later in the year, with a free ticket and a snazzy t-shirt for every volunteer.";
 
 export const metadata: Metadata = {
   title: "Call for Volunteers",
@@ -13,10 +13,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://nidevconf.com/volunteers" },
   // openGraph does not merge with the layout's, so the image comes along again
   openGraph: {
-    title: "Call for Volunteers | NIDC 2026",
+    title: "Call for Volunteers | NIDC 2027",
     description,
     url: "https://nidevconf.com/volunteers",
-    images: ["/images/volunteers.jpg"],
+    images: ["/images/volunteers/team-2026.jpg"],
   },
 };
 
@@ -34,19 +34,17 @@ export default function VolunteersPage() {
               Call for <span className="hl">volunteers</span>.
             </h1>
             <p className="sec-lead">
-              NIDC is back babyyyy. Thanks to everyone who’s part of the team making it happen.
-            </p>
-            <p className="sec-lead">
-              <strong>Volunteer applications are now closed.</strong> Thank you to everyone who
-              applied!
+              <strong>Volunteer applications for NIDC 2027 aren’t open yet.</strong>{" "}
+              <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> and
+              we’ll give you a shout when they are.
             </p>
 
             <figure className="statement-photo">
               <img
-                src="/images/volunteers.jpg"
+                src="/images/volunteers/team-2026.jpg"
                 width="2000"
                 height="1333"
-                alt="The NIDC volunteer team in pink shirts cheering in the International Convention Centre Belfast foyer"
+                alt="The NIDC 2026 volunteers in pink shirts and organisers in light blue cheering with arms raised in the ICC Belfast foyer"
               />
             </figure>
 
@@ -89,8 +87,8 @@ export default function VolunteersPage() {
               <Lightbox
                 photos={[
                   {
-                    src: "/images/volunteers/help-desk.jpg",
-                    alt: "A volunteer in a pink VOLUNTEER shirt at the help desk, an attendee picking pens from a case",
+                    src: "/images/volunteers/help-desk-2026.jpg",
+                    alt: "A volunteer in a pink NIDC 2026 shirt at the help desk, sorting pens from a tub while an attendee waits",
                   },
                   {
                     src: "/images/volunteers/trolley.jpg",
@@ -123,8 +121,8 @@ export default function VolunteersPage() {
                     alt: "Art at the International Convention Centre Belfast podium, mid-sentence, hands out",
                   },
                   {
-                    src: "/images/volunteers/podium-glasses.jpg",
-                    alt: "A track host at the podium introducing the next talk",
+                    src: "/images/volunteers/audience-2026.jpg",
+                    alt: "The audience applauding at the end of a talk in the main hall",
                   },
                   {
                     src: "/images/volunteers/podium-portrait.jpg",
@@ -155,8 +153,8 @@ export default function VolunteersPage() {
                     alt: "Two organisers in pink shirts giving a thumbs up in the foyer",
                   },
                   {
-                    src: "/images/volunteers/three.jpg",
-                    alt: "Three volunteers in pink NIDC shirts grinning in the exhibition hall",
+                    src: "/images/volunteers/three-2026.jpg",
+                    alt: "Three volunteers in pink NIDC 2026 shirts smiling by the window, fairy lights behind them",
                   },
                   {
                     src: "/images/volunteers/unicorn.jpg",
@@ -194,11 +192,12 @@ export default function VolunteersPage() {
                 ]}
               />
 
-              <h2 id="signup">Applications closed</h2>
+              <h2 id="signup">Applications open later in the year</h2>
               <p>
-                Volunteer applications for NIDC 2026 are now closed. A huge thank you to everyone
-                who applied. If you signed up, we’ll be in touch with the details. See you on the
-                day!
+                Volunteer applications for NIDC 2027 aren’t open yet. When they are, the sign-up
+                will be right here, and there’s a free ticket and a snazzy t-shirt in it for you.{" "}
+                <a href="https://www.linkedin.com/company/nidevconf">Follow us on LinkedIn</a> to
+                hear first.
               </p>
               <p>
                 If you have any questions, contact us at{" "}

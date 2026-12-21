@@ -54,7 +54,7 @@
   /* Measured height of the sticky header: 16px padding + a 41px nav button + 16px.
      Three places need to agree on it — the hero's viewport maths, and the
      scroll-margin that keeps anchored sections from landing underneath it. */
-  --header-h:73px;
+  --header-h:64px;
 
   /* --ink again, captured here so a card that repaints its own --ink for its
      text can still find the original for its background */
@@ -158,6 +158,10 @@ ul{margin:0;}
 /* real brand lockup: <> mark + NIDC wordmark (set height via --logo-h) */
 .logo{display:inline-flex;align-items:center;gap:11px;text-decoration:none;line-height:0;}
 .logo img{display:block;width:auto;height:var(--logo-h,22px);}
+/* The wordmark PNG is mostly padding: the letters fill rows 53-296 of 430. In
+   the header, trim that padding off the layout box with negative margins so a
+   big logo doesn't make the header taller than --header-h. */
+.site-header .logo img{margin:calc(var(--logo-h) * -0.123) 0 calc(var(--logo-h) * -0.312);}
 
 /* terminal flavour — monospace (agenda times, read time), pink prompt + blinking cursor */
 .mono{font-family:var(--mono);}
@@ -205,7 +209,8 @@ ul{margin:0;}
    ============================================================ */
 .site-header{position:sticky;top:0;z-index:50;background:var(--bg);}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;
-  gap:16px;padding-top:16px;padding-bottom:16px;}
+  gap:16px;padding-top:12px;padding-bottom:12px;
+  box-sizing:border-box;min-height:var(--header-h);} /* the hero, sticky bits and anchor offsets all assume this height */
 .site-header .nav-links{display:flex;gap:26px;align-items:center;flex-wrap:wrap;}
 /* :not(.btn) or this outranks .btn-primary and repaints the CTA's white type */
 .site-header .nav-links a:not(.btn){color:var(--ink);font-family:var(--display);font-weight:500;font-size:15px;}
@@ -293,6 +298,10 @@ ul{margin:0;}
 /* Pinned to the bottom of the video panel. The wrap's padding-bottom below reserves
    its height so the centred copy can't run under it on a short viewport. */
 .hero .wrap{padding-bottom:calc(var(--s6) + 88px);}
+/* phones: "tech community." never wraps, so the headline scales with the screen
+   instead of pushing the grid item wider than the viewport (min-width:0 lets it shrink) */
+.hero .wrap{min-width:0;}
+@media (max-width:560px){.hero h1{font-size:min(40px,9.5vw);}}
 .hero-sponsor{position:absolute;left:0;right:0;bottom:calc(16px + 28px);z-index:1;
   display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none;}
 .hero-sponsor-label{font-family:var(--display);font-weight:500;font-size:12px;color:var(--white);}
@@ -318,6 +327,7 @@ ul{margin:0;}
 .hero .btn-primary:hover{background:#E0E0E0;}
 .hero .btn-secondary{color:var(--white);border-color:var(--white);}
 .hero .btn-secondary:hover{background:var(--white);color:#121212;}
+.hero .btn-row{justify-content:center;margin-top:28px;}
 
 /* Topic chips — highlighters for the schedule. They follow you down it: sticky
    just under the header for as long as the section lasts (sticky is bounded by
@@ -709,7 +719,7 @@ footer.site{padding:var(--s6) 0 var(--s5);background:var(--bg-2);}
 .foot-blurb{color:var(--muted);font-size:15px;max-width:44ch;margin-top:16px;}
 .foot-term{font-family:var(--display);font-weight:500;font-size:13px;color:var(--pink-dk);margin-top:18px;
   line-height:1.5;}
-.foot-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;}
+.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
 .foot-cols h4{font-family:var(--display);font-weight:500;font-size:13px;letter-spacing:.1em;
   text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
 .foot-cols a{display:block;color:var(--ink);font-size:14px;margin-bottom:9px;}
@@ -1037,9 +1047,27 @@ footer.site .social-github{--brand:#FFFFFF;}
 @media (max-width:560px){.feedback-frame{height:2900px;}}
 .feedback-frame + .sec-lead{margin-top:16px;}
 
-/* /maps: one block per level, centred like the other call pages */
-.venue-map{margin-top:56px;scroll-margin-top:96px;}
-.venue-map .sec-title{font-size:clamp(26px,4vw,36px);text-align:center;}
-.venue-map .sec-lead{margin:8px auto 0;text-align:center;}
-.venue-map-link{display:block;margin-top:20px;}
-.venue-map-link img{display:block;width:100%;height:auto;border-radius:var(--r);}
+
+/* NIDC 2027 "loading" joke at the end of the home page: a fake build that sticks at 99% */
+.loading-nidc{margin:0 auto;max-width:640px;text-align:left;}
+.loading-nidc-term{border:1px solid var(--line);border-radius:var(--r);background:var(--field);
+  overflow:hidden;font-size:14px;line-height:1.6;color:var(--ink);}
+.loading-nidc-bar{display:flex;justify-content:space-between;gap:12px;padding:8px 16px;
+  border-bottom:1px solid var(--line);color:var(--muted);font-size:12px;}
+.loading-nidc-log{list-style:none;margin:0;padding:14px 16px 6px;
+  box-sizing:border-box;height:9.6em;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:flex-end;}
+@media (max-width:560px){.loading-nidc-log{height:18.5em;}}
+.loading-nidc-log li{overflow-wrap:anywhere;white-space:pre-wrap;} /* keeps npm-style indents */
+.loading-nidc-warn{color:var(--pink-dk);}
+.loading-nidc-meter{display:flex;align-items:center;gap:12px;padding:6px 16px 0;}
+.loading-nidc-track{flex:1;height:10px;border-radius:var(--r-pill);background:var(--line);overflow:hidden;}
+.loading-nidc-fill{height:100%;width:var(--p);background:var(--pink);border-radius:var(--r-pill);
+  transition:width .15s linear;}
+.loading-nidc-pct{min-width:3ch;text-align:right;font-weight:500;}
+.loading-nidc-title{margin:0;padding:12px 16px 16px;font-weight:600;font-size:16px;}
+@media (prefers-reduced-motion:reduce){.loading-nidc-fill{transition:none;}}
+
+/* speakers/volunteers "calls open later" line after villages: one line, so the
+   neighbouring sections' padding is all the spacing it needs */
+.section.calls-later{padding-top:0;padding-bottom:0;}

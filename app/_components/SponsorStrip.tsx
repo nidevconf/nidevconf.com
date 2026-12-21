@@ -52,7 +52,7 @@ export default function SponsorStrip() {
   return (
     <section className="sponsor-strips" aria-labelledby="sponsors-title">
       <h2 className="sec-title" id="sponsors-title">
-        Sponsors
+        With thanks to the 2026 sponsors
       </h2>
       {ROWS.map(({ label, tier }) => {
         const sponsors = SPONSORS.filter((s) => s.tier === tier);
